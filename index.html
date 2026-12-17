@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClayWave</title>
+<meta name="description" content="ClayWave: a sculpted brick facade. Rotate the model, see its real dimensions and place it in your space.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow+Condensed:wght@500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="vendor/model-viewer.min.js"></script>
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ============ HEADER ============ -->
+<header class="site-header">
+  <div class="header-inner">
+    <a class="wordmark" href="#top" aria-label="ClayWave, back to top">
+      <span class="wm-top" aria-hidden="true">CLAYWAVE</span>
+      <span class="wm-bottom" aria-hidden="true">CLAYWAVE</span>
+    </a>
+    <nav class="main-nav" aria-label="Main">
+      <a href="#place">The place</a>
+      <a href="#form">The form</a>
+    </nav>
+    <nav class="utility-nav" aria-label="Utility">
+      <a href="#verb">The verb</a>
+      <a href="#images">Images</a>
+      <a href="#codex">Codex</a>
+      <a class="ar-link" href="#form">View in AR</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============ 1. TITLE (HERO) ============ -->
+<section class="hero" id="top" aria-labelledby="hero-title">
+  <div class="hero-slides">
+    <img class="hero-img is-active" src="images/facade-golden-hour.jpg" alt="The ClayWave brick facade glowing at golden hour">
+    <img class="hero-img" src="images/brick-detail.jpg" alt="Close-up of the curving brick bands">
+    <img class="hero-img" src="images/night.jpg" alt="The facade lit from within at night">
+  </div>
+  <div class="hero-shade" aria-hidden="true"></div>
+  <div class="hero-content">
+    <!-- TEXT: title (from texts.md) -->
+    <h1 id="hero-title">ClayWave</h1>
+    <svg class="hero-arrow" viewBox="0 0 220 40" aria-hidden="true"><path d="M2 28 C 50 6, 110 6, 150 22 S 200 30, 214 14 M200 8 L214 14 L206 28" /></svg>
+    <!-- TEXT: subtitle / date line (from texts.md) -->
+    <p class="hero-meta">A wave of fired clay · Model at 1:1, in metres</p>
+  </div>
+  <div class="hero-controls">
+    <button class="arrow-btn" data-hero="prev" aria-label="Previous image"><svg viewBox="0 0 40 20"><path d="M38 10H3M11 2 3 10l8 8"/></svg></button>
+    <button class="arrow-btn" data-hero="next" aria-label="Next image"><svg viewBox="0 0 40 20"><path d="M2 10h35M29 2l8 8-8 8"/></svg></button>
+  </div>
+</section>
+
+<!-- ============ 2. THE PLACE ============ -->
+<section class="section" id="place" aria-labelledby="place-title">
+  <div class="col">
+    <div class="section-head">
+      <h2 id="place-title">The place</h2>
+      <!-- TEXT: the place, tagline -->
+      <p class="tagline">A street corner, a plaza, and a building that turns to meet them.</p>
+    </div>
+    <div class="two-col">
+      <div class="body-text">
+        <!-- TEXT: the place, body (from texts.md) -->
+        <p>The building stands on a busy city street, set back behind a wide paved plaza with trees and low planters. Its new face is drawn from the curving brick bands that run across the front and pull visitors toward the entrance.</p>
+        <p>Throughout the day the brick shifts in colour with the light: pale in the morning, deep orange at sunset, and glowing from within after dark.</p>
+      </div>
+      <figure class="card">
+        <img src="images/street-corner.jpg" alt="The facade seen from the street corner" loading="lazy">
+        <figcaption><em class="cat">Site</em><span class="card-title">From the street corner</span></figcaption>
+      </figure>
+    </div>
+  </div>
+  <div class="col">
+    <div class="banner">
+      <img src="images/wide-plaza.jpg" alt="Wide view of the plaza in front of the facade" loading="lazy">
+      <div class="banner-content">
+        <p class="banner-title">On the plaza</p>
+        <a class="btn" href="#images">See all images</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. THE VERB (the one teal block) ============ -->
+<section class="feature" id="verb" aria-labelledby="verb-title">
+  <div class="col feature-grid">
+    <div class="feature-left">
+      <h2 id="verb-title">The verb</h2>
+      <div class="outline-arrows" aria-hidden="true">
+        <svg viewBox="0 0 60 40"><path d="M4 20h48M38 6l14 14-14 14"/></svg>
+        <svg viewBox="0 0 60 40"><path d="M4 20h48M38 6l14 14-14 14"/></svg>
+        <svg viewBox="0 0 60 40"><path d="M4 20h48M38 6l14 14-14 14"/></svg>
+      </div>
+      <!-- TEXT: the verb (from texts.md) -->
+      <p class="feature-intro">To wave: brick laid in bands that rise, fold and roll across the facade, as if clay were still soft and moving.</p>
+      <a class="btn" href="#form">Explore the form</a>
+    </div>
+    <div class="feature-right">
+      <figure class="card">
+        <img src="images/brick-detail.jpg" alt="Close-up of the layered brick bands" loading="lazy">
+        <figcaption><em class="cat">Detail</em><span class="card-title card-title--u">The brick bands</span><span class="meta">Fired clay, layered courses</span></figcaption>
+      </figure>
+      <figure class="card">
+        <img src="images/night.jpg" alt="The facade lit at night" loading="lazy">
+        <figcaption><em class="cat">Evening</em><span class="card-title card-title--u">Lit from within</span><span class="meta">After dark</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. THE FORM (3D model) ============ -->
+<section class="section section--grey" id="form" aria-labelledby="form-title">
+  <div class="col">
+    <div class="section-head">
+      <h2 id="form-title">The form</h2>
+      <!-- TEXT: the form, tagline -->
+      <p class="tagline">Drag to turn it. Open on your phone to place it, at real size, in your own space.</p>
+    </div>
+
+    <div class="viewer-wrap">
+      <model-viewer id="model"
+        src="model.glb"
+        alt="3D model of the ClayWave form, which visitors can rotate"
+        camera-controls
+        touch-action="pan-y"
+        camera-orbit="-30deg 70deg auto"
+        max-camera-orbit="auto 100deg 300%"
+        shadow-intensity="0.6"
+        exposure="1"
+        interaction-prompt="auto"
+        ar
+        ar-modes="webxr scene-viewer quick-look"
+        ar-scale="fixed"
+        ar-placement="floor">
+
+        <button slot="ar-button" class="btn btn--ar" id="ar-button">View in your space</button>
+
+        <!-- dimension corner dots -->
+        <button slot="hotspot-dot+X-Y+Z" class="dot" data-position="1 -1 1" data-normal="1 0 0" tabindex="-1" aria-hidden="true"></button>
+        <button slot="hotspot-dot+X-Y-Z" class="dot" data-position="1 -1 -1" data-normal="1 0 0" tabindex="-1" aria-hidden="true"></button>
+        <button slot="hotspot-dot+X+Y-Z" class="dot" data-position="1 1 -1" data-normal="0 1 0" tabindex="-1" aria-hidden="true"></button>
+        <button slot="hotspot-dot-X+Y-Z" class="dot" data-position="-1 1 -1" data-normal="0 1 0" tabindex="-1" aria-hidden="true"></button>
+        <button slot="hotspot-dot-X-Y-Z" class="dot" data-position="-1 -1 -1" data-normal="-1 0 0" tabindex="-1" aria-hidden="true"></button>
+        <button slot="hotspot-dot-X-Y+Z" class="dot" data-position="-1 -1 1" data-normal="-1 0 0" tabindex="-1" aria-hidden="true"></button>
+        <!-- dimension labels -->
+        <button slot="hotspot-dim+X-Y" class="dim" data-position="1 -1 0" data-normal="1 0 0" tabindex="-1"></button>
+        <button slot="hotspot-dim+X-Z" class="dim" data-position="1 0 -1" data-normal="1 0 0" tabindex="-1"></button>
+        <button slot="hotspot-dim+Y-Z" class="dim" data-position="0 -1 -1" data-normal="0 1 0" tabindex="-1"></button>
+        <button slot="hotspot-dim-X-Z" class="dim" data-position="-1 0 -1" data-normal="-1 0 0" tabindex="-1"></button>
+        <button slot="hotspot-dim-X-Y" class="dim" data-position="-1 -1 0" data-normal="-1 0 0" tabindex="-1"></button>
+
+        <svg id="dim-lines" class="dim-lines hide" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <line class="dim-line"></line><line class="dim-line"></line><line class="dim-line"></line><line class="dim-line"></line><line class="dim-line"></line>
+        </svg>
+
+        <div slot="progress-bar" class="progress"><div class="progress-fill"></div></div>
+      </model-viewer>
+
+      <div class="viewer-bar">
+        <label class="toggle"><input type="checkbox" id="show-dims" checked> Show dimensions</label>
+        <p class="dims-readout" id="dims-readout" aria-live="polite">Height — · Width — · Depth —</p>
+        <p class="ar-note" id="ar-note">Open this page on a phone to place the object in your space at its real size.</p>
+      </div>
+    </div>
+
+    <div class="two-col two-col--form">
+      <div class="body-text">
+        <!-- TEXT: the form, body (from texts.md) -->
+        <p>The model shows the form as a single sculpted mass: bands of clay that lift away from the wall, curl over the openings and settle back again. Every curve is one continuous gesture.</p>
+        <p>The file is built in metres at real size, so in augmented reality it appears exactly as large as it is. It cannot be scaled up or down.</p>
+      </div>
+      <figure class="card">
+        <img src="images/form-white-model.jpg" alt="White study model of the form" loading="lazy">
+        <figcaption><em class="cat">Study</em><span class="card-title">The white model</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. IMAGES (carousel) ============ -->
+<section class="section section--carousel" id="images" aria-labelledby="images-title">
+  <div class="col">
+    <div class="section-head section-head--carousel">
+      <h2 id="images-title">Images</h2>
+      <p class="tagline">Twelve views, from the street to the brick.</p>
+      <div class="carousel-controls">
+        <a class="view-all" href="#images" id="view-all">View all</a>
+        <button class="arrow-btn arrow-btn--dark" data-carousel="prev" aria-label="Scroll images left"><svg viewBox="0 0 40 20"><path d="M38 10H3M11 2 3 10l8 8"/></svg></button>
+        <button class="arrow-btn arrow-btn--dark" data-carousel="next" aria-label="Scroll images right"><svg viewBox="0 0 40 20"><path d="M2 10h35M29 2l8 8-8 8"/></svg></button>
+      </div>
+    </div>
+  </div>
+  <div class="carousel" id="carousel" tabindex="0" aria-label="Image gallery, scrolls sideways">
+    <figure class="card"><img src="images/facade-golden-hour.jpg" alt="Facade at golden hour" loading="lazy"><figcaption><em class="cat">Facade</em><span class="card-title">Golden hour</span></figcaption></figure>
+    <figure class="card"><img src="images/eye-level-35mm.jpg" alt="Eye-level view, 35 mm" loading="lazy"><figcaption><em class="cat">Street</em><span class="card-title">Eye level, 35 mm</span></figcaption></figure>
+    <figure class="card"><img src="images/brick-detail.jpg" alt="Brick detail" loading="lazy"><figcaption><em class="cat">Detail</em><span class="card-title">The brick bands</span></figcaption></figure>
+    <figure class="card"><img src="images/night.jpg" alt="Night view" loading="lazy"><figcaption><em class="cat">Evening</em><span class="card-title">Lit from within</span></figcaption></figure>
+    <figure class="card"><img src="images/form-white-model.jpg" alt="White study model" loading="lazy"><figcaption><em class="cat">Study</em><span class="card-title">The white model</span></figcaption></figure>
+    <figure class="card"><img src="images/street-view-01.jpg" alt="Street view" loading="lazy"><figcaption><em class="cat">Street</em><span class="card-title">Morning</span></figcaption></figure>
+    <figure class="card"><img src="images/street-view-02.jpg" alt="Street view" loading="lazy"><figcaption><em class="cat">Street</em><span class="card-title">Across the plaza</span></figcaption></figure>
+    <figure class="card"><img src="images/street-view-03.jpg" alt="Street view" loading="lazy"><figcaption><em class="cat">Street</em><span class="card-title">Late afternoon</span></figcaption></figure>
+    <figure class="card"><img src="images/street-view-04.jpg" alt="Street view" loading="lazy"><figcaption><em class="cat">Street</em><span class="card-title">The entrance</span></figcaption></figure>
+    <figure class="card"><img src="images/street-corner.jpg" alt="From the street corner" loading="lazy"><figcaption><em class="cat">Site</em><span class="card-title">From the corner</span></figcaption></figure>
+    <figure class="card"><img src="images/wide-plaza.jpg" alt="Wide plaza view" loading="lazy"><figcaption><em class="cat">Site</em><span class="card-title">The plaza</span></figcaption></figure>
+    <figure class="card"><img src="images/through-the-trees.jpg" alt="Seen through the trees" loading="lazy"><figcaption><em class="cat">Site</em><span class="card-title">Through the trees</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- ============ 6. CODEX ============ -->
+<section class="section" id="codex" aria-labelledby="codex-title">
+  <div class="col">
+    <div class="section-head">
+      <h2 id="codex-title">Codex</h2>
+      <!-- TEXT: codex, tagline -->
+      <p class="tagline">The facts of the object.</p>
+    </div>
+    <div class="two-col">
+      <dl class="codex">
+        <div><dt>Name</dt><dd>ClayWave</dd></div>
+        <div><dt>Material</dt><dd>Fired clay brick</dd></div>
+        <div><dt>Height</dt><dd data-dim="y">—</dd></div>
+        <div><dt>Width</dt><dd data-dim="x">—</dd></div>
+        <div><dt>Depth</dt><dd data-dim="z">—</dd></div>
+        <div><dt>Scale</dt><dd>1:1, in metres</dd></div>
+        <div><dt>Model</dt><dd>model.glb</dd></div>
+      </dl>
+      <div class="body-text">
+        <!-- TEXT: codex, body (from texts.md) -->
+        <p>The codex gathers the rules of the project: one material, one gesture, one scale. Brick is laid in continuous courses that follow the curve, so the wall reads as a single surface rather than a collection of parts.</p>
+        <a class="read-more" href="#form">Read more +</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="col footer-inner">
+    <span class="wordmark wordmark--footer" aria-hidden="true"><span class="wm-top">CLAYWAVE</span><span class="wm-bottom">CLAYWAVE</span></span>
+    <p class="meta">© 2026 ClayWave</p>
+    <a class="read-more" href="#top">Back to top +</a>
+  </div>
+</footer>
+
+<!-- Accessibility button -->
+<button class="a11y-btn" id="a11y-btn" aria-pressed="false" aria-label="Larger text">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="4.5" r="2"/><path d="M4 8.5l8 1.5 8-1.5M12 10v5m0 0-3.5 7M12 15l3.5 7"/></svg>
+</button>
+
+<script src="main.js"></script>
+</body>
+</html>
